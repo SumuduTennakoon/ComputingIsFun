@@ -55,6 +55,13 @@ AI tools helped write and improve the text and Python code in these notebooks:
 
 The README files were written with help from Claude.
 
+> [!NOTE]
+> **What I learned from working with AI**
+>
+> Reworking these tutorials showed me that AI can amplify human capability and creativity, not diminish it. The secret is what you bring to it: background knowledge, original thoughts, and good references. Then have a real conversation. Question the output, check it, and refine it until it becomes something meaningful.
+>
+> Human-centered, human-in-the-loop collaboration with AI is a skill, and we need to practice it.
+
 ## Author and license
 
 Sumudu Tennakoon, PhD | [www.datasciencefoundations.com](https://www.datasciencefoundations.com)
