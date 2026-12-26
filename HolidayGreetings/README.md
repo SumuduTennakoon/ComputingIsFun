@@ -40,9 +40,9 @@ The text greetings also need `colorama` (Python), or Julia with the `IJulia` and
 
 ## AI assistance
 
-The ideas and concepts are mine, except for the story described below. AI tools helped write and improve the text and Python code: [Claude](https://claude.ai) for the Christmas 2026 tutorials, [Microsoft Copilot](https://copilot.microsoft.com) for Happy New Year 2026, and both Copilot and [Claude Code](https://claude.ai/code) for the flag.
+The ideas and concepts are mine, except for the short Santa story described below. AI tools helped write and improve the text and Python code: [Claude](https://claude.ai) for the Christmas 2026 tutorials, [Microsoft Copilot](https://copilot.microsoft.com) for Happy New Year 2026, and both Copilot and [Claude Code](https://claude.ai/code) for the flag.
 
-**About the story:** the "greeting machine" story in the Christmas 2026 tutorials is not my original idea. Claude came up with it from our conversation while we were building them. It draws on familiar Christmas themes: Santa's workshop, trouble on Christmas Eve, and a new helper who saves the day. "The night before Christmas" echoes the 1823 poem *A Visit from St. Nicholas*.
+**About the Santa story:** the short opening of the Christmas 2026 tutorials, where Santa asks you to help with the broken greeting machine, is not my original idea. It came from Claude during our conversation while building the tutorials. It draws on familiar Christmas themes: Santa's workshop, trouble on Christmas Eve, and a new helper who saves the day. "The night before Christmas" echoes the 1823 poem *A Visit from St. Nicholas*.
 
 ## Author and license
 

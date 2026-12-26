@@ -41,7 +41,7 @@ Some notebooks need one or two more packages. Each folder's README lists them.
 
 ## AI assistance
 
-The ideas and concepts in this repository come from my own thoughts, amplified by interaction with AI tools and their suggestions. I now use AI to improve the quality and educational value of the content.
+The ideas and concepts in this repository come from my own thoughts, amplified by interaction with AI tools and their suggestions. I now use AI to improve the quality and educational value of the content. The short Santa story that opens the Christmas 2026 tutorials came from Claude.
 
 AI tools helped write and improve the text and Python code in these notebooks:
 
