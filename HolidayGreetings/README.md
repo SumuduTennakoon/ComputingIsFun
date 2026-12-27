@@ -2,16 +2,17 @@
 
 Make holiday cards, animations, and text greetings with code.
 
-## Christmas 2026: a two-part tutorial
+## Christmas 2026: a three-part tutorial
 
 **New to coding?** Start with Tutorial 1. It begins from zero.
 
 | Tutorial | What you make | What you learn | Colab |
 |---|---|---|---|
 | 1. [Make a Christmas Card with Python](merrychristmas_2026_tutorial1_card.ipynb) | Two Christmas cards | Loops, functions, lists, dictionaries, and drawing | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/merrychristmas_2026_tutorial1_card.ipynb) |
-| 2. [Bring Your Christmas Tree to Life in 3D with Python](merrychristmas_2026_tutorial2_3d.ipynb) | A turning 3D tree with lights, gifts, a snowman, and falling snow | NumPy, 3D, and animation | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/merrychristmas_2026_tutorial2_3d.ipynb) |
+| 2. [Bring Your Christmas Tree to Life in 3D with Python](merrychristmas_2026_tutorial2_3d.ipynb) | A turning 3D tree with lights, gifts, and falling snow | NumPy, 3D, and animation | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/merrychristmas_2026_tutorial2_3d.ipynb) |
+| 3. [Build a Snowman in 3D with Python](merrychristmas_2026_tutorial3_snowman.ipynb) | A snowman beside your 3D tree | Building objects from simple shapes, and designing your own | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/merrychristmas_2026_tutorial3_snowman.ipynb) |
 
-Both have exercises with automatic checks and hidden solutions. A "Not yet" message means the exercise is waiting for your code.
+All three have exercises with automatic checks and hidden solutions. A "Not yet" message means the exercise is waiting for your code.
 
 ## More animations
 

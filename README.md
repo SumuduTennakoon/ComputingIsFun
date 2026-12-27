@@ -12,7 +12,7 @@ Each activity is a Jupyter notebook that you can read, run, and change. I keep u
 
 | Folder | What you make |
 |---|---|
-| 🎄 **[HolidayGreetings](HolidayGreetings/README.md)** | Christmas cards, a 3D Christmas tree, New Year fireworks, a waving flag, and text greetings |
+| 🎄 **[HolidayGreetings](HolidayGreetings/README.md)** | Christmas cards, a 3D Christmas tree and snowman, New Year fireworks, a waving flag, and text greetings |
 | 🌹 **[ValentinesDay](ValentinesDay/README.md)** | A 3D rose that blooms, and a bouquet |
 | 🥧 **[PiDay](PiDay/README.md)** | Your own estimates of π |
 
@@ -47,7 +47,7 @@ AI tools helped write and improve the text and Python code in these notebooks:
 
 | Notebook | AI tool |
 |---|---|
-| Christmas 2026, Tutorials 1 and 2 | [Claude](https://claude.ai) |
+| Christmas 2026, Tutorials 1, 2, and 3 | [Claude](https://claude.ai) |
 | Happy New Year 2026 | [Microsoft Copilot](https://copilot.microsoft.com) |
 | Waving U.S. Flag | [Microsoft Copilot](https://copilot.microsoft.com) (2025 original), [Claude Code](https://claude.ai/code) (2026 update) |
 | Building Numerical Roses | [Microsoft Copilot](https://copilot.microsoft.com) |
