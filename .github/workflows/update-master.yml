@@ -1,0 +1,28 @@
+# Old links use the branch name "master". This keeps master the same as main,
+# so those links always show the latest version.
+name: Update master from main
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # adds a "Run workflow" button on the Actions page
+
+permissions:
+  contents: write           # needed to update the master branch
+
+concurrency:
+  group: update-master      # one update at a time
+
+jobs:
+  update-master:
+    if: github.repository == 'SumuduTennakoon/ComputingIsFun'      # do not run in forks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0    # the full history
+
+      # Without --force, this stops with an error if master has commits that main does not
+      - name: Copy main to master
+        run: git push origin HEAD:refs/heads/master
