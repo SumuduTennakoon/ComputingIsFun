@@ -12,7 +12,7 @@ Each activity is a Jupyter notebook that you can read, run, and change. I keep u
 
 | Folder | What you make |
 |---|---|
-| 🎄 **[HolidayGreetings](HolidayGreetings/README.md)** | Christmas cards, a 3D Christmas tree and snowman, New Year fireworks, a waving flag, and text greetings |
+| 🎄 **[HolidayGreetings](HolidayGreetings/README.md)** | Christmas cards, an animated 3D Christmas scene, New Year fireworks, a waving flag, and text greetings |
 | 🌹 **[ValentinesDay](ValentinesDay/README.md)** | A 3D rose that blooms, and a bouquet |
 | 🥧 **[PiDay](PiDay/README.md)** | Your own estimates of π |
 
@@ -21,7 +21,7 @@ Each activity is a Jupyter notebook that you can read, run, and change. I keep u
 | If you... | Try |
 |---|---|
 | have never coded | [Make a Christmas Card with Python](HolidayGreetings/merrychristmas_2026_tutorial1_card.ipynb) |
-| know loops, functions, lists, and dictionaries | [Bring Your Christmas Tree to Life in 3D with Python](HolidayGreetings/merrychristmas_2026_tutorial2_3d.ipynb) |
+| know loops, functions, lists, and dictionaries | [Build a 3D Christmas Tree with Python](HolidayGreetings/merrychristmas_2026_tutorial2_3d.ipynb) |
 | enjoy math | [Building Numerical Roses](ValentinesDay/numerical_roses.ipynb) or [Unrolling π](PiDay/PiDay.ipynb) |
 
 ## How to run the notebooks
