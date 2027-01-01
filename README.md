@@ -48,6 +48,7 @@ AI tools helped write and improve the text and Python code in these notebooks:
 | Notebook | AI tool |
 |---|---|
 | Christmas 2026, Tutorials 1, 2, and 3 | [Claude](https://claude.ai) |
+| Happy New Year 2027 | [Microsoft Copilot](https://copilot.microsoft.com) (2026 original), [Claude Code](https://claude.ai/code) (2027 update) |
 | Happy New Year 2026 | [Microsoft Copilot](https://copilot.microsoft.com) |
 | Waving U.S. Flag | [Microsoft Copilot](https://copilot.microsoft.com) (2025 original), [Claude Code](https://claude.ai/code) (2026 update) |
 | Building Numerical Roses | [Microsoft Copilot](https://copilot.microsoft.com) |

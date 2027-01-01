@@ -18,6 +18,7 @@ All three have exercises with automatic checks and hidden solutions. A "Not yet"
 
 | Notebook | What you make | Colab |
 |---|---|---|
+| [Happy New Year 2027](newyear_greeting_2027.ipynb) | Fireworks over a night city, with a message of your own | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/newyear_greeting_2027.ipynb) |
 | [Happy New Year 2026](newyear_greeting_2026.ipynb) | Fireworks that move with gravity | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/newyear_greeting_2026.ipynb) |
 | [Waving U.S. Flag](animated_flag_July4th.ipynb) | A waving flag for July 4th | [Open](https://colab.research.google.com/github/SumuduTennakoon/ComputingIsFun/blob/master/HolidayGreetings/animated_flag_July4th.ipynb) |
 
@@ -41,7 +42,7 @@ The text greetings also need `colorama` (Python), or Julia with the `IJulia` and
 
 ## AI assistance
 
-The ideas and concepts are mine, except for the short Santa story described below. AI tools helped write and improve the text and Python code: [Claude](https://claude.ai) for the Christmas 2026 tutorials, [Microsoft Copilot](https://copilot.microsoft.com) for Happy New Year 2026, and both Copilot and [Claude Code](https://claude.ai/code) for the flag.
+The ideas and concepts are mine, except for the short Santa story described below, and the rising rocket and night city in Happy New Year 2027, which Claude suggested. AI tools helped write and improve the text and Python code: [Claude](https://claude.ai) for the Christmas 2026 tutorials, [Microsoft Copilot](https://copilot.microsoft.com) for Happy New Year 2026, and both Copilot and [Claude Code](https://claude.ai/code) for Happy New Year 2027 and the flag.
 
 **About the Santa story:** the short opening of the Christmas 2026 tutorials, where Santa asks you to help with the broken greeting machine, is not my original idea. It came from Claude during our conversation while building the tutorials. It draws on familiar Christmas themes: Santa's workshop, trouble on Christmas Eve, and a new helper who saves the day. "The night before Christmas" echoes the 1823 poem *A Visit from St. Nicholas*.
 
